@@ -1,6 +1,6 @@
 Welcome to the Parking-lot----Dynamic-Libraries wiki!
 # Parking Lot -- Dynamic Libraries
-![uml Parking lot](https://github.com/Srzlays/Parking-lot----Dynamic-Libraries/blob/main/umlParqueadero.png)
+![uml Parking lot](https://github.com/Srzlays/Srzlays-Parking-lot----Dynamic-Libraries/blob/main/umlParqueadero.png)
 
 Proyecto académico que simula la administración de un parqueadero usando:
 
